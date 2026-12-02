@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"my-mcp-server-a8c2a280": {
+			"url": "https://mcp.miro.com/",
+			"type": "http"
+		}
+	}
+}
