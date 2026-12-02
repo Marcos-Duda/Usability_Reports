@@ -40,11 +40,11 @@ Progress: <status>
 Build Focus: <current delivery timing, if applicable>
 Squad: <team or owners, if known>
 ADO Theme or Epic: <work tracking reference, if known>
-Last Updated: <YYYY-FullMonthName-DD>
+Last Updated: <DD FullMonthName YYYY>
 ---
 ```
 
-Use valid YAML. Set `Last Updated` to the date of the latest relevant supplied update in `YYYY-FullMonthName-DD` format, with the month spelled out in full (for example, `2026-December-01`).
+Use valid YAML. Set `Last Updated` to the date of the latest relevant supplied update in `DD FullMonthName YYYY` format, with the month spelled out in full (for example, `01 December 2026`).
 
 ### 2. Title and source-of-truth note
 
@@ -72,10 +72,6 @@ Create one table for each severity type, for five tables total. Put the Severity
 
 Use one row per distinct issue. Preserve issue names, severity, heuristic labels, evidence, and ADO references from the source. Do not merge distinct issues or duplicate an issue across tables. If the source does not provide a field, use `Not provided` or `TBD`; recommendations may be proposed from the evidence but must be identified as recommendations, not as source findings. Do not invent ADO IDs or links.
 
-For every distinct issue in the tables, also create a separate Markdown detail page in a sibling folder named `<roadmap-basename>-items/` (the roadmap filename without its `.md` extension). Give each page a stable, filesystem-safe filename based on the issue identifier or title, and ensure different issues cannot overwrite one another. Each page must include the issue title and all eight table fields, with the same issue details and no invented facts. Link the `Item` cell to its detail page using a relative link. Make the link open in a new tab using an HTML anchor with `target="_blank"` and `rel="noopener"`; retain a readable link label. Keep the table row as a compact index, and put the full issue details on its page. Create exactly one detail page per issue, including Severity 0 issues.
-
-Include all five severity tables even if some severities have no issues. For an empty severity, keep the table header and add `No issues identified` immediately below it; do not count that note as an issue.
-
 At the very end of the document, add a severity count summary with one row each for severities 4, 3, 2, 1, and 0, in that order:
 
 | Severity | Issue count |
@@ -83,7 +79,7 @@ At the very end of the document, add a severity count summary with one row each 
 
 Count distinct issues from the tables, including severity 0 issues; report `0` for an empty severity. Do not impose word, row, or item limits or omit issues to shorten the document.
 
-### 5. `⚡ 3. Weekly Pulse & PM Queue`
+<!-- ### 5. `⚡ 3. Weekly Pulse & PM Queue`
 
 Include only active, useful operating information from the supplied material:
 
@@ -96,7 +92,7 @@ Do not turn every discussion point into an action. Keep completed actions out of
 
 ### 6. `🔮 4. Customer Signal`
 
-Summarize customer or user evidence, its date or source, and its implications for the roadmap. Separate observed feedback from interpretation. Do not claim broad customer validation from a single anecdote. If no customer evidence was supplied, say so or omit the section.
+Summarize customer or user evidence, its date or source, and its implications for the roadmap. Separate observed feedback from interpretation. Do not claim broad customer validation from a single anecdote. If no customer evidence was supplied, say so or omit the section. -->
 
 ## Quality Check Before Delivery
 
